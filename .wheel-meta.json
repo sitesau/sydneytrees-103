@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1084,
+  "structure": "umbrella",
+  "slug": "sydneytrees-103",
+  "project": "tree-services-sydney-pros-and-cons-dcc8715bfe95da43428aa3b07a1d",
+  "parent_t1_ref": "sydneytrees-151",
+  "node_role": "feeder",
+  "money_target": "sydneytrees.net.au",
+  "primary_kw": "tree services sydney pros and cons",
+  "intended_url": "http://tree-services-sydney-pros-and-cons-dcc8715bfe95da43428aa3b07a1d.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "4faa14bef0a73123",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/sydneytrees-151/",
+      "anchor": "Tree Services Sydney Checklist: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
